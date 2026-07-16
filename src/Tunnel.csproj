@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RepositoryUrl>https://github.com/Abderrelmsd/Tunnel</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Abderrelmsd/Tunnel</PackageProjectUrl>
+    <PackageId>Tunnel</PackageId>
+    <Description>Reverse-tunnel gateway and agent: reach systems behind a customer firewall over one outbound WebSocket, authenticated by a Keep-issued credential, connecting through Wire's resilience.</Description>
+    <RootNamespace>Tunnel</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.12" />
+    <PackageReference Include="Wire" Version="0.1.0" />
+    <PackageReference Include="Keep" Version="0.1.0" />
+    <PackageReference Include="Bedrock" Version="0.1.0" />
+    <PackageReference Include="Mesh" Version="0.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tunnel.Tests" />
+  </ItemGroup>
+</Project>

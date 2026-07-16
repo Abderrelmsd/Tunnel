@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>tunnel-agent</AssemblyName>
+    <RootNamespace>Tunnel.AgentHost</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
+    <ProjectReference Include="..\..\src\Tunnel.csproj" />
+  </ItemGroup>
+</Project>
