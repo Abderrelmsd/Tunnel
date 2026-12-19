@@ -9,10 +9,10 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.12" />
-    <PackageReference Include="Abderrelmsd.Wire" Version="0.1.0" />
-    <PackageReference Include="Abderrelmsd.Keep" Version="0.1.0" />
-    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.4.1" />
-    <PackageReference Include="Abderrelmsd.Mesh" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Wire" Version="0.2.0" />
+    <PackageReference Include="Abderrelmsd.Keep" Version="0.3.0" />
+    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.5.0" />
+    <PackageReference Include="Abderrelmsd.Mesh" Version="0.3.0" />
   </ItemGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
