@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Tunnel</PackageProjectUrl>
     <PackageId>Tunnel</PackageId>
     <Description>Reverse-tunnel gateway and agent: reach systems behind a customer firewall over one outbound WebSocket, authenticated by a Keep-issued credential, connecting through Wire's resilience.</Description>
+    <PackageTags>dotnet;csharp;reverse-tunnel;websocket;gateway;networking</PackageTags>
     <RootNamespace>Tunnel</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
