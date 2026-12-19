@@ -7,7 +7,7 @@ Use it to talk to an on-premises ERP or database gateway that the customer will 
 ## Install
 
 ```bash
-dotnet add package Tunnel
+dotnet add package abderrelmsd.Tunnel
 ```
 
 ## Gateway (your side)
